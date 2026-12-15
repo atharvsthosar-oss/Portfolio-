@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atharv — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="#top">Atharv<span>.</span></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Hi, I'm Atharv</p>
+        <h1>Building things people use.</h1>
+        <p class="role">Web developer<span class="caret"></span></p>
+        <p class="lede">I'm a student who turns ideas into working products, from web apps to data tools. Browse my projects below.</p>
+        <div class="cta">
+          <a class="btn primary" href="#work">See my work</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="stage">
+        <img class="photo" src="photo.gif" alt="Portrait of Atharv with tool icons">
+      </div>
+    </div>
+
+    <section id="work">
+      <p class="label">Selected work</p>
+      <h2>Projects</h2>
+      <ul class="index">
+        <li style="--c:#F5A623"><div><h3>Banking Bytes India</h3><p>A Marathi-English banking knowledge app with daily facts and search.</p></div><small>01</small></li>
+        <li style="--c:#E0683A"><div><h3>AnnaSetu</h3><p>A food rescue platform connecting surplus food with people who need it.</p></div><small>02</small></li>
+        <li style="--c:#3FB68B"><div><h3>Campusnest</h3><p>Student housing platform, from concept through branding.</p></div><small>03</small></li>
+        <li style="--c:#8A7CF0"><div><h3>RD Collection Tool</h3><p>A recurring deposit data-entry tool with customer auto-fill.</p></div><small>04</small></li>
+      </ul>
+    </section>
+
+    <section id="about" class="about">
+      <div>
+        <p class="label">About</p>
+        <h2>Curious, practical, a bit obsessive.</h2>
+        <p>Most of my projects start as a problem I noticed around campus or at home, and end as a small product with a clear purpose. I like the full path: understanding the problem, designing the screen, and shipping it.</p>
+        <p>Right now I'm going deeper into frontend engineering and product design.</p>
+        <div class="chips">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>SQL</span><span>Git</span>
+        </div>
+      </div>
+      <div class="side"><img src="photo.gif" alt=""></div>
+    </section>
+
+    <section id="contact">
+      <p class="label">Contact</p>
+      <h2>Let's build something.</h2>
+      <form class="form" action="mailto:atharvsthosar@gmail.com?subject=Portfolio%20message" method="post" enctype="text/plain">
+        <input type="text" name="Name" placeholder="Your name" aria-label="Your name" required>
+        <input type="email" name="Email" placeholder="Your email" aria-label="Your email" required>
+        <textarea name="Message" placeholder="Your message" aria-label="Your message" required></textarea>
+        <button type="submit">Send message</button>
+      </form>
+      <div class="contact-links">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=atharvsthosar@gmail.com" target="_blank" rel="noopener">Email me</a>
+        <a href="https://www.linkedin.com/in/atharv-thosar-701a93376" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Atharv. Built by hand.</footer>
+</div>
+</body>
+</html>
